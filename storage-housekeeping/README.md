@@ -30,3 +30,7 @@ Real run: the same command without `-WhatIf`. In Azure Automation, import it as 
 - Test against a non-production share
 - Deletion is permanent unless soft delete is enabled on the share, so check that setting
 - Keep the retention period longer than your longest reprocessing window
+
+## Testing
+
+Tested against a throwaway storage account with sample files: a dry run with `-WhatIf` listed the expected files, and a real run deleted them, including files in sub-folders. Empty folders are left in place.
